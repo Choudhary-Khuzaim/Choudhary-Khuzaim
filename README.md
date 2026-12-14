@@ -19,7 +19,7 @@
 <br><br>
  
 <!-- Action Buttons -->
-<a href="https://khuzaaim-portfolio.vercel.app" target="_blank">
+<a href="https://khuzaaim-portfolio-cyan.vercel.app" target="_blank">
   <img src="https://img.shields.io/badge/🌐_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=58a6ff&labelColor=161b22" alt="Portfolio" />
 </a>
 <a href="https://www.linkedin.com/in/muhammad-khuzaim-sajjad-539754250/" target="_blank">
@@ -147,22 +147,22 @@ Served as **Class Representative (CR)** for my Software Engineering cohort at KI
 <br>
  
 <div align="center">
-  <a href="https://khuzaaim-portfolio.vercel.app" target="_blank">
+  <a href="https://khuzaaim-portfolio-cyan.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/🤖_Rahzaan_(Agentic_AI)-0d1117?style=for-the-badge&labelColor=161b22&color=58a6ff" alt="Rahzaan" />
   </a>
-  <a href="https://khuzaaim-portfolio.vercel.app" target="_blank">
+  <a href="https://khuzaaim-portfolio-cyan.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/🚘_Rydo_(Mobility_App)-0d1117?style=for-the-badge&labelColor=161b22&color=58a6ff" alt="Rydo" />
   </a>
-  <a href="https://khuzaaim-portfolio.vercel.app" target="_blank">
+  <a href="https://khuzaaim-portfolio-cyan.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/🛒_DealZone_(E--Commerce)-0d1117?style=for-the-badge&labelColor=161b22&color=58a6ff" alt="DealZone" />
   </a>
-  <a href="https://khuzaaim-portfolio.vercel.app" target="_blank">
+  <a href="https://khuzaaim-portfolio-cyan.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/✈️_Travio_(Travel_App)-0d1117?style=for-the-badge&labelColor=161b22&color=58a6ff" alt="Travio" />
   </a>
 </div>
  
 <p align="center">
-  <sub>✨ <i>Click any badge above or visit my <a href="https://khuzaaim-portfolio.vercel.app"><b>Live Portfolio</b></a> for full case studies and live demos.</i></sub>
+  <sub>✨ <i>Click any badge above or visit my <a href="https://khuzaaim-portfolio-cyan.vercel.app"><b>Live Portfolio</b></a> for full case studies and live demos.</i></sub>
 </p>
  
 ---
@@ -218,7 +218,7 @@ Served as **Class Representative (CR)** for my Software Engineering cohort at KI
  
   <br><br>
  
-  <a href="https://khuzaaim-portfolio.vercel.app" target="_blank">
+  <a href="https://khuzaaim-portfolio-cyan.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/🌐_Live_Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=58a6ff&labelColor=161b22" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/muhammad-khuzaim-sajjad-539754250/" target="_blank">
@@ -235,4 +235,3 @@ Served as **Class Representative (CR)** for my Software Engineering cohort at KI
  
 <!-- ===================== FOOTER (animated wave) ===================== -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" alt="Footer" />
- 
